@@ -1,6 +1,5 @@
 * [Overview](https://github.com/mozilla-services/syncstorage-rs/wiki/overview)
 * [Contacts](https://github.com/mozilla-services/syncstorage-rs/wiki/contacts)
-* [Definitions](https://github.com/mozilla-services/syncstorage-rs/wiki/definitions)
 * [Development](https://github.com/mozilla-services/syncstorage-rs/wiki/development)
 * [Environments](https://github.com/mozilla-services/syncstorage-rs/wiki/environments)
 * [Releases](https://github.com/mozilla-services/syncstorage-rs/wiki/releases)
