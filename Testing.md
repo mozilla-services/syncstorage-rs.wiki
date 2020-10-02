@@ -14,14 +14,14 @@ We’re defining rough pass/no pass thresholds here, and will refine as needed. 
    * FAIL - Failure greater than or equal to 0.001%.
 * Client Integration Tests:
   * FxA automation - FxA + Sync
-   * [https://mozilla.github.io/ecosystem-platform/docs/process/integration-with-fxa](https://mozilla.github.io/ecosystem-platform/docs/process/integration-with-fxa)
-   * [https://github.com/mozilla/fxa/tree/master/packages/fxa-content-server/tests/functional](https://github.com/mozilla/fxa/tree/master/packages/fxa-content-server/tests/functional)
+    * [https://mozilla.github.io/ecosystem-platform/docs/process/integration-with-fxa](https://mozilla.github.io/ecosystem-platform/docs/process/integration-with-fxa)
+    * [https://github.com/mozilla/fxa/tree/master/packages/fxa-content-server/tests/functional](https://github.com/mozilla/fxa/tree/master/packages/fxa-content-server/tests/functional)
   * App services e2e tests
-   * [https://github.com/mozilla/application-services/tree/master/testing/sync-test](https://github.com/mozilla/application-services/tree/master/testing/sync-test)
+    * [https://github.com/mozilla/application-services/tree/master/testing/sync-test](https://github.com/mozilla/application-services/tree/master/testing/sync-test)
   * Desktop Fenix automation
     * [https://github.com/mozilla-mobile/fenix/blob/master/app/src/androidTest/java/org/mozilla/fenix/syncintegration/SyncIntegrationTest.kt](https://github.com/mozilla-mobile/fenix/blob/master/app/src/androidTest/java/org/mozilla/fenix/syncintegration/SyncIntegrationTest.kt)
   * Sync iOS automation
-   * [https://github.com/mozilla-mobile/firefox-ios/blob/master/XCUITests/IntegrationTests.swift](https://github.com/mozilla-mobile/firefox-ios/blob/master/XCUITests/IntegrationTests.swift)
+    * [https://github.com/mozilla-mobile/firefox-ios/blob/master/XCUITests/IntegrationTests.swift](https://github.com/mozilla-mobile/firefox-ios/blob/master/XCUITests/IntegrationTests.swift)
 
 ### Manual
 
