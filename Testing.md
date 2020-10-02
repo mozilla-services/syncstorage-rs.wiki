@@ -32,3 +32,23 @@ We’re defining rough pass/no pass thresholds here, and will refine as needed. 
  * If you open up one of those tests (ie [here](https://testrail.stage.mozaws.net/index.php?/auth/login/L2Nhc2VzL3ZpZXcvNDcxMzIwJmdyb3VwX2J5PWNhc2VzOnNlY3Rpb25faWQmZ3JvdXBfb3JkZXI9YXNjJmdyb3VwX2lkPTU1NjQyLTY2NDc5ZjE0MDFiOGUzZDY0M2E0NjM0MTg0YWU3NWQzYTg5MWZmNTM2Y2I2MDcwNDI0MWIyMTQyYzEwN2Q3MTk:)) you can see under “preconditions” there’s a set of testing instructions. Based on those instructions, we can confirm that SV is already testing against staging instance of Durable Sync here.
 * If QA finds an issue in staging, they should contact #services-engineering for triage. We’ll identify if the issue is worth rolling a new release for staging, or if it’s safe to allow the issue to roll out to production without being immediately addressed. If a new release needs to be created, we need to also be cautious to understand what else may have been merged to master since the previous release so as not to introduce any unwanted changes that may go untested.
 
+### Tools
+
+* We have a collection of example bookmark files and tools [here](https://github.com/mozilla-services/services-engineering/tree/master/scripts/bookmarks) that can be useful when performing manual testing.
+* There is also a collection of [Conditioned Profiles](https://searchfox.org/mozilla-central/source/testing/condprofile/README.rst) that can be useful in both manual and automated tests.
+
+## Process:
+
+### For regular releases:
+* Code changes are required as part of the [release creation process](https://github.com/mozilla-services/syncstorage-rs#creating-releases), which means all the automated tests via CircleCI will be run.
+
+
+### For major/high risk releases:
+A major/high risk release is identified by the team as something that either impacts a large section of the codebase (ie, sweeping re-write), or is a change that we have other reason to suspect might need some extra attention. An example of this can be found [here](https://github.com/mozilla-services/syncstorage-rs/releases/tag/0.2.2) (identified by team as high risk because of the [pagination optimization](https://github.com/mozilla-services/syncstorage-rs/commit/9266f753cfdfc3203673eaf2fafb0899b2c76233)), or changes to the spanner queries that we’d like to perform additional specific tests against.
+
+* Same as regular releases AND:
+* Additional load tests run as needed.
+* Release manager or EM/EPM should ensure we have an appropriate [PI request](https://jira.mozilla.com/browse/PI-430) created to coordinate manual testing. We’ll want to get this request in as early as possible to ensure time for coordination with the QA team. See [here](https://mana.mozilla.org/wiki/pages/viewpage.action?spaceKey=PI&title=PI+Request) for more details on the PI Request process.
+* If the releases fixes a security issue, make sure to involve Security.
+
+If we’re adding new tests as part of a release, we’ll need to pay attention to make sure they’re actually being run automatically. If not, they may need to be manually triggered for the first release create that includes them.
