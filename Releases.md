@@ -19,3 +19,25 @@ We have an assigned release manager, which will rotate monthly. For regular feat
   * If no new changes have merged to master since last release: no new release is created.
 * Production:
   * If the version in production does not match the version in staging (sometimes it will match if no release was created in the previous cycle), then the release manager files a new [deployment request](https://bugzilla.mozilla.org/enter_bug.cgi?product=Cloud+Services&component=Operations%3A+Deployment+Requests) for Ops to manually release to production. [This bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1661358) is a good example of what should be included in this request - ie, list of changes, required config changes, etc.
+
+Here's an example to illustrate how this process works:
+
+|   | Staging  |  Production |   
+|---|---|---|
+| Week 1  |  v0.0.4 |  v0.0.3 |
+| Week 2  |  v0.0.4 |  v0.0.3 |
+| Week 3  |  v0.0.5 |  v0.0.4 |
+
+
+### For time sensitive releases:
+
+Most of the time, waiting 4 weeks to roll out a change to production is fine. Sometimes however, we’ll run into something that’s time sensitive and needs to be deployed more quickly. If that’s the case, the release manager can tag a new release at any time, and then follow the steps to request a production or staging deployment.
+
+We’ll track these types of requests [here](Most of the time, waiting 4 weeks to roll out a change to production is fine. Sometimes however, we’ll run into something that’s time sensitive and needs to be deployed more quickly. If that’s the case, the release manager can tag a new release at any time, and then follow the steps to request a production or staging deployment.
+
+We’ll track these types of requests here, in order to understand how often we decide to short circuit the regular release process. 
+
+Here’s what happens during the release cycle for these kinds of fixes:
+), in order to understand how often we decide to short circuit the regular release process. 
+
+Here’s what happens during the release cycle for these kinds of fixes:
