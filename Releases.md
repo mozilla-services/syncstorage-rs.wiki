@@ -49,3 +49,20 @@ Here’s what happens during the release cycle for these kinds of fixes:
 |  Production fix ("hotfix") | Hotfix is also deployed to staging (ie, we still want manual testing/etc)  | Hotfix deployed. No more changes to the release process after that.   | Hotfix deployed. No more changes to the release process after that.   | Hotfix replaces planned prod release for this week.  |
 |   |   |   |   |   |
 
+
+## Release requirements:
+
+|   |  Staging | Production  |
+|---|---|---|
+|  Automated unit & integration tests pass | X  |  X |
+| QA has not identified blockers via manual testing  |   |  X |
+| Release manager has determined we’re safe to release  |  X |  X |
+|  Release date is not a holiday (if so, we’ll either skip for the week, or move back a day - will be communicated to relevant teams as needed) | X  | X  |
+
+## Automated deployments:
+
+**NEW GITHUB RELEASE CREATED -> Staging**. When a new release is created, CircleCI is [configured](https://github.com/mozilla-services/syncstorage-rs/blob/master/.circleci/config.yml) to automatically create a new docker tag and deploy to staging. 
+
+## Manual deployments:
+
+**RELEASE MANAGER FILES OPS REQUEST -> Production**. Following our regular release calendar, the release manager files a new [deployment request](https://bugzilla.mozilla.org/enter_bug.cgi?product=Cloud+Services&component=Operations%3A+Deployment+Requests) for Ops to manually release to production as needed.
