@@ -42,8 +42,10 @@ Here’s what happens during the release cycle for these kinds of fixes:
 
 Here’s what happens during the release cycle for these kinds of fixes:
 
-|   | Week 1 - staging  |  Week 1 - prod |   Week 2 - staging |  Week 2 - prod |  
-|---|---|---|--|
-| Staging fix ("warmfix")  |  If we can get a fix in, deploy it to staging. No more changes to the release process after that. |  N/A | Staging fix replaces planned staging release for this week. | N/A |
-| Production fix ("hotfix")  |  Hotfix is also deployed to staging (ie, we still want manual testing/etc). |  Hotfix deployed. No more changes to the release process after that. | Hotfix is also deployed to staging (ie, we still want manual testing/etc) | Hotfix replaces planned prod release for this week.|
+
+|   | Week 1 - staging  | Week 1 - prod  |  Week 2 - staging |  Week 2 - prod |
+|---|---|---|---|---|
+| Staging fix ("warmfix")  |   |   |   |   |
+|  Production fix ("hotfix") |   |   |   |   |
+|   |   |   |   |   |
 
