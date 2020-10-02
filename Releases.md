@@ -1,0 +1,21 @@
+## Creating Releases
+We appoint a release manager from the team, and rotate every month to share the load here (includes devs + em).
+
+On release day, release manager:
+1. Checks for changes to the dependent [functional tests](https://github.com/mozilla-services/server-syncstorage/tree/master/syncstorage/tests/functional) that live in the [server-syncstorage repo](https://github.com/mozilla-services/server-syncstorage) repo. If the tests have changed, we’ll need to create a new server-syncstorage release and manually specify that tag in the jenkins UI in order to trigger manual tests.
+1. Follows [these instructions](https://github.com/mozilla-services/syncstorage-rs#creating-releases) to create a new release as needed: both in the codebase, and as an official GitHub release.
+
+## Release Process
+
+### For regular releases:
+
+We have an assigned release manager, which will rotate monthly. For regular feature and maintenance work and non critical bug fixes, we follow a predictable 2 week release cycle. This means we have 2 weeks to test new changes against staging before they roll out to production. 
+
+* Releases happen every other Monday.
+** Release calendar is [here (internal link)](https://calendar.google.com/calendar/u/0?cid=bW96aWxsYS5jb21fcDBmdWJhMGtpbWExMG9jbmJua21zZnBobzhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ).
+** If it’s a holiday/etc we’ll use the release calendar to communicate agreed upon changes accordingly.
+* Staging:
+** If new changes have merged to master since last release, the release manager creates a new release. The release gets automatically deployed to staging.
+** If no new changes have merged to master since last release: no new release is created.
+* Production:
+** If the version in production does not match the version in staging (sometimes it will match if no release was created in the previous cycle), then the release manager files a new [deployment request](https://bugzilla.mozilla.org/enter_bug.cgi?product=Cloud+Services&component=Operations%3A+Deployment+Requests) for Ops to manually release to production. [This bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1661358) is a good example of what should be included in this request - ie, list of changes, required config changes, etc.
