@@ -11,7 +11,7 @@ On release day, release manager:
 
 We have an assigned release manager, which will rotate monthly. For regular feature and maintenance work and non critical bug fixes, we follow a predictable 2 week release cycle. This means we have 2 weeks to test new changes against staging before they roll out to production. 
 
-* Releases happen every other Monday.
+* Releases happen every other Tuesday.
   * Release calendar is [here](https://calendar.google.com/calendar/u/0?cid=bW96aWxsYS5jb21fcDBmdWJhMGtpbWExMG9jbmJua21zZnBobzhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) (internal link).
   * If it’s a holiday/etc we’ll use the release calendar to communicate agreed upon changes accordingly.
 * Staging:
