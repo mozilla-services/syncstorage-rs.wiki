@@ -4,7 +4,7 @@ We appoint a release manager from the team, and rotate every month to share the 
 On release day, release manager:
 1. Checks for changes to the dependent [functional tests](https://github.com/mozilla-services/server-syncstorage/tree/master/syncstorage/tests/functional) that live in the [server-syncstorage repo](https://github.com/mozilla-services/server-syncstorage) repo. If the tests have changed, we’ll need to create a new server-syncstorage release and manually specify that tag in the jenkins UI in order to trigger manual tests.
 1. Follows [these instructions](https://github.com/mozilla-services/syncstorage-rs#creating-releases) to create a new release as needed: both in the codebase, and as an official GitHub release.
-1. Files a new [deployment request](https://bugzilla.mozilla.org/enter_bug.cgi?product=Cloud+Services&component=Operations%3A+Deployment+Requests)
+1. Files a new [deployment request](https://bugzilla.mozilla.org/enter_bug.cgi?product=Cloud+Services&component=Operations%3A+Deployment+Requests).
 1. Monitors production dashboards [here](https://earthangel-b40313e5.influxcloud.net/d/JyobZHPZk/sync-operational-status?orgId=1&from=now-7d&to=now&refresh=1m&var-environment=prod-sync) and [here](https://earthangel-b40313e5.influxcloud.net/d/5kIPrfbWj/sync-rs-prod?orgId=1&refresh=1m&from=now-7d&to=now) during and after the release.
 
 ## Release Process
