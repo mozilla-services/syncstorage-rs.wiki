@@ -26,6 +26,7 @@ We’re defining rough pass/no pass thresholds here, and will refine as needed. 
 ### Manual
 
 * You can perform sync testing for the environments by [adjusting configuration](https://mozilla.github.io/ecosystem-platform/docs/process/sync-testing) on the various sync clients.
+* If testing Android, you may wish to [enable android dev mode](https://github.com/mozilla-services/syncstorage-rs/wiki/Enabling-Dev-Mode-on-Android), and point to a local or stage sync server.
 * Manual test plans:
   * [Durable Sync test plan](https://docs.google.com/document/d/1vL0lw6uLbfuoS0QnjWy-MXi5m1_y7DK-xJvt13-DsVo/edit#heading=h.z6ne0og04bp5) - Test plan used by Softvision for both the initial rollout and user migration for Durable Sync.
 * Regular sync testing against staging is currently performed on a weekly cadence by Softvision as part of the Firefox train releases. Here’s a [list of the tests performed](https://testrail.stage.mozaws.net/index.php?/auth/login/L3N1aXRlcy92aWV3LzUyOCZncm91cF9ieT1jYXNlczpzZWN0aW9uX2lkJmdyb3VwX29yZGVyPWFzYyZncm91cF9pZD02MDg1Ny01ZjlmMzAxN2Q4MGE1MzEwZjI2YmRlN2E5MzRhOTAyNzg1YzY2ZmZiMjVjOTRhMzIyOTU0Y2QzMTNkMjQwMTYx).
