@@ -7,10 +7,10 @@ Each variable requires a PREFIX. The default is `SYNC` which is prepended to eac
 * SYNC_CORS_ALLOWED_METHODS [`["DELETE", "GET", "POST", "PUT"]`]
 * SYNC_CORS_ALLOWED_ORIGIN [`"*"`] - CORS allowed origin for requests
 * SYNC_CORS_MAX_AGE [`1728000`] - Max age for request
-* SYNC_HOST [`127.0.0.1`] - Default Application host name (used for self-referential URLs)
+* SYNC_HOST [`127.0.0.1`] - Default Application host name (for network binding)
 * SYNC_HUMAN_LOGS [`FALSE`] - Display log output in more human friendly form, rather than JSON
 * SYNC_MASTER_SECRET [`None`] - String containing the master secret bytes
-* SYNC_PORT [`8000`] - Default Application Port
+* SYNC_PORT [`8000`] - Default Application Port (for network binding)
 * SYNC_STATSD_HOST [`"localhost"`] - Name of host to send metric info
 * SYNC_STATSD_PORT [`8125`] - Port to send metric info
 
