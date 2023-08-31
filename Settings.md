@@ -1,6 +1,3 @@
-
-# Sync Settings
-
 All settings for sync are specified either in a configuration file or as Environment variables.
 For ease, the following lists these as environment variables.
 Each variable requires a PREFIX. The default is `SYNC` which is prepended to each environment variable.
