@@ -6,5 +6,5 @@ These steps presume you're using Fenix (Firefox for Android v.82+).
 3. Scroll to the bottom of the *Settings* menu and select "*About Firefox*"
 4. Tap the Firefox Logo 5 times. (A small text balloon may appear at the bottom of the screen indicating progression to developer mode)
 5. Once Developer Mode is enabled, tap the Return Arrow
-6. At the top of the Settings menu, you should see two new menu options: "*Custom Firefox Account server*"  and "*Custom Sync server*". These may be set to the URL for your testing server.
+6. At the top of the Settings menu, you should see "Sync Debug" which will have three new menu options: "*Custom Firefox Account server*", "*Custom Sync server*", and "*Custom Push server*". These may be set to the URLs for your testing servers.
 
